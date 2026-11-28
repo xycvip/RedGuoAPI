@@ -3661,7 +3661,23 @@ spider.accountParse = function (action, text) {
     // （兔火AI剧场 / 光宇出品 / 梦绘星界）。只取这一组作为出品方。
     // hot_celebrity_user_list 是热门演职员（演员），不属于出品方，绝不并入——
     // 否则「出品方」里会出现演员。
-    const groups = Array.isArray(data.main_creator_user_list) ? data.main_creator_user_list : [];
+    // 出品方必须严格按 group_type === "出品方" 取组。main_creator_user_list 里会混入
+    // 其它创作身份分组（如剧中人/演职员/联合出品），只认官方标注的「出品方」那一组，
+    // 否则把全部组 flatMap 后 Kotlin 侧取第一个 creator 就会显示成剧中人。
+    const allGroups = Array.isArray(data.main_creator_user_list) ? data.main_creator_user_list : [];
+    let groups = allGroups.filter(group => group && String(group.group_type || '').trim() === '出品方');
+    // 兜底：个别剧未在 group 上标注 group_type，但成员 base_info.user_tag.sub_title_list
+    // 明确带「出品方」标签（官方身份标注）。只认这两类证据，绝不用「全部组」兜底——
+    // 那会把剧中人/演职员当成出品方，正是上一次的错误来源。
+    if (!groups.length) {
+      const tagged = allGroups.flatMap(group => Array.isArray(group && group.ugc_user_infos) ? group.ugc_user_infos : [])
+        .filter(row => {
+          const base = row && row.base_info ? row.base_info : {};
+          const tags = (base.user_tag && base.user_tag.sub_title_list) || (row.user_tag && row.user_tag.sub_title_list) || [];
+          return Array.isArray(tags) && tags.some(t => t && String(t.text || '').trim() === '出品方');
+        });
+      if (tagged.length) groups = [{ ugc_user_infos: tagged }];
+    }
     const rows = groups.flatMap(group => Array.isArray(group && group.ugc_user_infos) ? group.ugc_user_infos : []);
     const seen = new Set();
     return { creators: rows.flatMap(row => {
