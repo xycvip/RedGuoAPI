@@ -3715,8 +3715,15 @@ spider.accountParse = function (action, text) {
       const id = digits(sub.series_id || row.item_id || vd.series_id || vd.series_id_str);
       if (!id || seen.has(id)) continue;
       seen.add(id);
+      // 取消预约接口 uncover_subscribe/v 的 item_id 要的是「预约记录 id」（row.item_id），
+      // 不是剧集 id（series_id）。两者是不同的编号：官方确认预约状态时用 reservationId 精确比对。
+      // 只输出剧集 id 会导致取消传错 id——服务端返回 code=0 却没真删，重拉时预约又出现。
+      // 这里把 row.item_id 单独输出，缺失时回退剧集 id 以兼容旧数据。
+      const ridRaw = digits(row.item_id);
+      const reservationId = ridRaw && /^[1-9]/.test(ridRaw) ? ridRaw : id;
       items.push({
         id,
+        reservationId,
         title: pick([vd.series_title, vd.series_name, sub.title, row.name]),
         // 对齐权威 CloudAccount.parseReservations：封面优先取预约行自身的 series_cover_url，
         // 再到各层 detail 的 cover/thumb_url。此前只找 video_detail/subscribe_data，

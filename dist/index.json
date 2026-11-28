@@ -2,10 +2,10 @@
   "schema": 1,
   "packageName": "com.x.hongguotv.bate",
   "script": {
-    "version": "v1.0.10-20261128",
+    "version": "v1.0.11-20261128",
     "path": "dist/hongguoTV/HongGuoTV.js",
-    "size": 589705,
-    "sha256": "60a1510614e2f912352c3028804c6878a770edad157444eafce1bf62fc6c1de6",
-    "builtAt": "2026-11-28T23:07+08:00"
+    "size": 590303,
+    "sha256": "2c9687ed9b65da44a48a7c37890335d4a8dad245f80cc9605ea6d556c457fd31",
+    "builtAt": "2026-11-28T23:16+08:00"
   }
 }
