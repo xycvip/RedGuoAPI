@@ -3657,9 +3657,10 @@ spider.accountParse = function (action, text) {
       return { id, episodes };
     }
     if (!data || typeof data !== 'object' || !['main_creator_user_list','hot_celebrity_user_list','celebrity_map_list'].some(key => key in data)) throw new Error('创作者列表格式已变化');
-    // 这里只取「主创作者」（发布方 / 制作方），也就是详情页作者信息要展示的人。
-    // hot_celebrity_user_list 是热门演职员（演员），不属于作者，绝不并入——
-    // 否则「作者信息」里会出现演员，与作者语义不符。
+    // main_creator_user_list 的 group_type 就是「出品方」，user_name 即官方展示的出品方名
+    // （兔火AI剧场 / 光宇出品 / 梦绘星界）。只取这一组作为出品方。
+    // hot_celebrity_user_list 是热门演职员（演员），不属于出品方，绝不并入——
+    // 否则「出品方」里会出现演员。
     const groups = Array.isArray(data.main_creator_user_list) ? data.main_creator_user_list : [];
     const rows = groups.flatMap(group => Array.isArray(group && group.ugc_user_infos) ? group.ugc_user_infos : []);
     const seen = new Set();
@@ -3670,8 +3671,12 @@ spider.accountParse = function (action, text) {
       const state = Number(relation.relation_type);
       if (!id || !name || seen.has(id)) return [];
       seen.add(id);
-      // 主创作者列表里的人即发布方 / 制作方，统一记为作者本人（3）。
-      return [{ id, name: name.slice(0,80), relativeType: 3,
+      // 主创作者列表即出品方（group_type=出品方），user_name 就是官方展示的出品方名
+      // （如「兔火AI剧场」「光宇出品」「梦绘星界」）。头像/简介一并带上，
+      // 避免 creatorProfile 补档案失败时出品方没有头像和昵称。
+      const avatar = cleanCoverUrl(String(base.user_avatar || base.expand_user_avatar || '')).replace(/^http:\/\//, 'https://');
+      const description = String(base.description || '').trim().slice(0, 200);
+      return [{ id, name: name.slice(0,80), avatar, description, relativeType: 3,
         following: [1,2,3,4].includes(state) ? state === 2 || state === 4 : null,
         canFollow: relation.can_follow === true && base.is_cancelled !== true }];
     }) };
@@ -3697,7 +3702,14 @@ spider.accountParse = function (action, text) {
       items.push({
         id,
         title: pick([vd.series_title, vd.series_name, sub.title, row.name]),
-        cover: cleanCoverUrl(pick([vd.series_cover, vd.series_cover_url, sub.cover, row.cover])),
+        // 对齐权威 CloudAccount.parseReservations：封面优先取预约行自身的 series_cover_url，
+        // 再到各层 detail 的 cover/thumb_url。此前只找 video_detail/subscribe_data，
+        // 漏掉行级字段，预约卡片海报因此为空。
+        cover: cleanCoverUrl(pick([
+          row.series_cover_url, row.series_cover, row.cover_url, row.cover, row.thumb_url,
+          vd.series_cover_url, vd.series_cover, vd.cover, vd.cover_url, vd.thumb_url,
+          sub.cover, sub.cover_url, sub.thumb_url, sub.series_cover_url, sub.series_cover
+        ])),
         description: pick([vd.series_intro, sub.video_desc, row.item_desc]),
         episodes: asInt(vd.episode_cnt || vd.episode_count || sub.episode_cnt || 0),
         online,
@@ -6516,11 +6528,11 @@ var AppPhoneLogin = (function () {
 
     var parsed = api.accountParse(action, await response.text());
 
-    // 云端收藏（bookshelf/video/list）和观看历史（read_progress/list）的轻量列表只返回剧集 id
-    // 与时间/进度，不带封面和标题。官方 App 会按 book_id 每批 50、最多 200 条拉 multi-detail
-    // 补 thumb_url 封面与标题（CloudAccount.favorites/detailRows/detailedSeries），否则只剩空海报卡。
-    // 这里对缺封面的条目补一次详情，失败不影响列表本身（封面留空由宿主兜底）。
-    if ((action === "history" || action === "favorites") && parsed && Array.isArray(parsed.items)) {
+    // 云端收藏（bookshelf/video/list）、观看历史（read_progress/list）与预约（subscribe/list）
+    // 的轻量列表只返回剧集 id 与时间/进度，不带封面和标题。官方 App 会按 book_id 每批 50、
+    // 最多 200 条拉 multi-detail 补 thumb_url 封面与标题（CloudAccount.detailRows/detailedSeries），
+    // 否则只剩空海报卡。这里对缺封面的条目补一次详情，失败不影响列表本身（封面留空由宿主兜底）。
+    if ((action === "history" || action === "favorites" || action === "reservations") && parsed && Array.isArray(parsed.items)) {
       var needDetail = parsed.items.filter(function (it) {
         return it && it.id && /^[1-9]\d{0,29}$/.test(String(it.id)) && !it.cover;
       });
