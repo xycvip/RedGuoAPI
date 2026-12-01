@@ -716,10 +716,10 @@
         "main.js": "bf3ec8646db2b1d8c3bc9cc1ac774dc530018401a6d60b979b6c92219c79cb50"
       },
       "adult": false,
-      "tag": "sorani-v1.0.1",
-      "releaseTag": "sorani-v1.0.1",
-      "assetName": "sorani-1.0.1.zip",
-      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/sorani-v1.0.1/sorani-1.0.1.zip"
+      "tag": "sorani-v1.0.2",
+      "releaseTag": "sorani-v1.0.2",
+      "assetName": "sorani-1.0.2.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/sorani-v1.0.2/sorani-1.0.2.zip"
     }
   ]
 }
