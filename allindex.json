@@ -2,7 +2,7 @@
   "format": 1,
   "repository": "xycvip/RedGuoAPI",
   "category": "adult",
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-01",
   "modules": [
     {
       "id": "beabox",
@@ -364,43 +364,6 @@
       "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/missav-v1.0.1/missav-1.0.1.zip"
     },
     {
-      "id": "sorani",
-      "name": "青空",
-      "version": "1.0.1",
-      "runtime": "js",
-      "api": 1,
-      "hosts": [
-        "api.sorani.cc"
-      ],
-      "capabilities": [
-        "search",
-        "account"
-      ],
-      "aliases": [
-        "sorani.net",
-        "www.sorani.net",
-        "api.sorani.cc",
-        "sorani.cc"
-      ],
-      "baseUrl": "https://www.sorani.net",
-      "allowEmptyCatalog": true,
-      "upstream": "https://github.com/guoapp-modules/sorani",
-      "upstreamRef": "main",
-      "sourceImport": "imported",
-      "license": "not-declared",
-      "repo": "xycvip/RedGuoAPI",
-      "path": "modules-all/sorani",
-      "adult": false,
-      "tag": "sorani-v1.0.1",
-      "releaseTag": "sorani-v1.0.1",
-      "sha256": {
-        "manifest.json": "2a7ad59c3396a894b6a1829034e40bc226208678e770dafe6f50eb0edf9bdf9b",
-        "main.js": "1281e5b325c12407e1e438556ad63251d95e71c137501d52e2d2f919a37d4eaf"
-      },
-      "assetName": "sorani-1.0.1.zip",
-      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/sorani-v1.0.1/sorani-1.0.1.zip"
-    },
-    {
       "id": "yeguo",
       "name": "野果",
       "version": "1.0.1",
@@ -720,6 +683,43 @@
       "releaseTag": "huangguo-old-v1.0.0",
       "assetName": "huangguo-old-1.0.0.zip",
       "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/huangguo-old-v1.0.0/huangguo-old-1.0.0.zip"
+    },
+    {
+      "id": "sorani",
+      "name": "青空",
+      "version": "1.0.2",
+      "runtime": "js",
+      "api": 1,
+      "hosts": [
+        "api.sorani.cc"
+      ],
+      "capabilities": [
+        "search",
+        "account"
+      ],
+      "aliases": [
+        "sorani.net",
+        "www.sorani.net",
+        "api.sorani.cc",
+        "sorani.cc"
+      ],
+      "baseUrl": "https://www.sorani.net",
+      "allowEmptyCatalog": true,
+      "upstream": "https://github.com/guoapp-modules/sorani",
+      "upstreamRef": "main",
+      "sourceImport": "imported",
+      "license": "not-declared",
+      "repo": "xycvip/RedGuoAPI",
+      "path": "modules-all/sorani",
+      "sha256": {
+        "manifest.json": "819479010feb90051c5b1904113c1eb538c242653e0ad2d9e12f975d48f7cdce",
+        "main.js": "bf3ec8646db2b1d8c3bc9cc1ac774dc530018401a6d60b979b6c92219c79cb50"
+      },
+      "adult": false,
+      "tag": "sorani-v1.0.1",
+      "releaseTag": "sorani-v1.0.1",
+      "assetName": "sorani-1.0.1.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/sorani-v1.0.1/sorani-1.0.1.zip"
     }
   ]
 }
