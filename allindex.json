@@ -750,7 +750,11 @@
         "manifest.json": "551a90ba157ecccc2cd4954dc1ad6a447266e00913fa3e5129beb7bb8dc8f581",
         "main.js": "2a1c90aae400cffb9d505abf058dbb74b57823286252de73fa9cade1e6089426"
       },
-      "adult": true
+      "adult": true,
+      "tag": "duanju-one-v1.0.0",
+      "releaseTag": "duanju-one-v1.0.0",
+      "assetName": "duanju-one-1.0.0.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/duanju-one-v1.0.0/duanju-one-1.0.0.zip"
     }
   ]
 }
