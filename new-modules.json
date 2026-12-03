@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "modules": [
     {
       "id": "beabox",
@@ -135,6 +135,15 @@
       "importedAt": "2026-11-21",
       "upstream": "guoapp-modules/huangguo-old",
       "sourceTreeSha": "25abad55c847fbf30ea58aaa81439195980ee512",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "duanju-one",
+      "name": "短剧one",
+      "version": "1.0.0",
+      "importedAt": "2026-12-03",
+      "upstream": "guoapp-modules/duanju-one",
+      "sourceTreeSha": "dd7b89778b6693b82e27d17b9131abe7b51c205f",
       "reviewStatus": "pending"
     }
   ]
