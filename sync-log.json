@@ -1722,6 +1722,51 @@
       ],
       "failed": [],
       "fatalErrors": []
+    },
+    {
+      "runAt": "2026-12-04T06:03:32Z",
+      "status": "completed",
+      "scannedRepositories": 21,
+      "moduleRepositories": 18,
+      "added": [],
+      "updated": [
+        "dsd",
+        "huangguoai",
+        "missav",
+        "yeguo"
+      ],
+      "unchanged": [
+        "beabox",
+        "guipian",
+        "hanxiaoquan",
+        "heitao",
+        "huangguo-video",
+        "huangju",
+        "jinguoduanju",
+        "sorani",
+        "hanime1",
+        "ikanbot",
+        "chaoliu",
+        "huangdou",
+        "huangguo-old",
+        "duanju-one"
+      ],
+      "skipped": [
+        {
+          "id": ".github",
+          "reason": "非模块候选仓库"
+        },
+        {
+          "id": "template",
+          "reason": "非模块候选仓库"
+        },
+        {
+          "id": "index",
+          "reason": "非模块候选仓库"
+        }
+      ],
+      "failed": [],
+      "fatalErrors": []
     }
   ]
 }

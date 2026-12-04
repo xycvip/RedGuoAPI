@@ -2,7 +2,7 @@
   "format": 1,
   "repository": "xycvip/RedGuoAPI",
   "category": "adult",
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "modules": [
     {
       "id": "beabox",
@@ -36,41 +36,6 @@
       },
       "assetName": "beabox-1.0.1.zip",
       "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/beabox-v1.0.1/beabox-1.0.1.zip"
-    },
-    {
-      "id": "dsd",
-      "name": "帝果",
-      "version": "1.0.1",
-      "runtime": "js",
-      "api": 1,
-      "hosts": [
-        "dsd.com.se",
-        "www.dsd.com.se"
-      ],
-      "capabilities": [
-        "search"
-      ],
-      "aliases": [
-        "dsd.com.se",
-        "www.dsd.com.se"
-      ],
-      "baseUrl": "https://www.dsd.com.se",
-      "allowEmptyCatalog": true,
-      "upstream": "https://github.com/guoapp-modules/dsd",
-      "upstreamRef": "main",
-      "sourceImport": "imported",
-      "license": "not-declared",
-      "repo": "xycvip/RedGuoAPI",
-      "path": "modules-all/dsd",
-      "adult": true,
-      "tag": "dsd-v1.0.1",
-      "releaseTag": "dsd-v1.0.1",
-      "sha256": {
-        "manifest.json": "20ae6c86a0d72e174eb8004ad32905bdefdec2a323c40a24bf65445221cc6565",
-        "main.js": "265afa272ac65273ec5d01b815d7905de3566c4329b57e131f854ec8105dbbbc"
-      },
-      "assetName": "dsd-1.0.1.zip",
-      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/dsd-v1.0.1/dsd-1.0.1.zip"
     },
     {
       "id": "guipian",
@@ -212,45 +177,6 @@
       "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/huangguo-video-v1.0.1/huangguo-video-1.0.1.zip"
     },
     {
-      "id": "huangguoai",
-      "name": "黄果 AI",
-      "version": "1.0.1",
-      "runtime": "js",
-      "api": 1,
-      "hosts": [
-        "huangguoai.com",
-        "*.lbvrhyir.cc",
-        "*.xxbgwypx.cc",
-        "*.ediayikma.cc",
-        "*.agdkczeyx.cc"
-      ],
-      "capabilities": [
-        "search",
-        "rankings"
-      ],
-      "aliases": [
-        "huangguo",
-        "huangguoai.com"
-      ],
-      "baseUrl": "https://huangguoai.com",
-      "allowEmptyCatalog": false,
-      "upstream": "https://github.com/guoapp-modules/huangguoai",
-      "upstreamRef": "main",
-      "sourceImport": "imported",
-      "license": "not-declared",
-      "repo": "xycvip/RedGuoAPI",
-      "path": "modules-all/huangguoai",
-      "adult": true,
-      "tag": "huangguoai-v1.0.1",
-      "releaseTag": "huangguoai-v1.0.1",
-      "sha256": {
-        "manifest.json": "7439d054b4672d1dc268bacfc886650e5142531905ff0fadc363e07af67efb61",
-        "main.js": "5b9e86ac42295b94b2abe1c8ee6a09cb2d86e01e45e44809f34ecb8b1cb7c5d0"
-      },
-      "assetName": "huangguoai-1.0.1.zip",
-      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/huangguoai-v1.0.1/huangguoai-1.0.1.zip"
-    },
-    {
       "id": "huangju",
       "name": "剧果",
       "version": "1.0.1",
@@ -327,92 +253,6 @@
       },
       "assetName": "jinguoduanju-1.0.1.zip",
       "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/jinguoduanju-v1.0.1/jinguoduanju-1.0.1.zip"
-    },
-    {
-      "id": "missav",
-      "name": "MissAV",
-      "version": "1.0.1",
-      "runtime": "js",
-      "api": 1,
-      "hosts": [
-        "missav.live",
-        "www.missav.live"
-      ],
-      "capabilities": [
-        "search"
-      ],
-      "aliases": [
-        "missav.live",
-        "www.missav.live"
-      ],
-      "baseUrl": "https://missav.live",
-      "allowEmptyCatalog": true,
-      "upstream": "https://github.com/guoapp-modules/missav",
-      "upstreamRef": "main",
-      "sourceImport": "imported",
-      "license": "not-declared",
-      "repo": "xycvip/RedGuoAPI",
-      "path": "modules-all/missav",
-      "adult": true,
-      "tag": "missav-v1.0.1",
-      "releaseTag": "missav-v1.0.1",
-      "sha256": {
-        "manifest.json": "a3c81f5188a0c9ef00e46f0a30a045beab5b39493ba357d94b80718cb808e524",
-        "main.js": "06774ff7d89489bdd200efd1a224b82e750eca83da25a52ad12f6b8f95134681"
-      },
-      "assetName": "missav-1.0.1.zip",
-      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/missav-v1.0.1/missav-1.0.1.zip"
-    },
-    {
-      "id": "yeguo",
-      "name": "野果",
-      "version": "1.0.1",
-      "runtime": "js",
-      "api": 1,
-      "hosts": [
-        "ygdj7.com",
-        "www.ygdj7.com",
-        "ygdj15.com",
-        "www.ygdj15.com",
-        "delta.ygrwdsgt.cc",
-        "yeguodj.com",
-        "www.yeguodj.com",
-        "*.buxefaex.cc",
-        "*.fzchosdi.cc",
-        "*.lwblvxvy.cc",
-        "*.vgbyziuz.cc"
-      ],
-      "capabilities": [
-        "search"
-      ],
-      "aliases": [
-        "ygdj7.com",
-        "www.ygdj7.com",
-        "ygdj15.com",
-        "www.ygdj15.com",
-        "analyze.buxefaex.cc",
-        "attract.vgbyziuz.cc",
-        "delta.ygrwdsgt.cc",
-        "yeguodj.com",
-        "www.yeguodj.com"
-      ],
-      "baseUrl": "https://attract.vgbyziuz.cc",
-      "allowEmptyCatalog": true,
-      "upstream": "https://github.com/guoapp-modules/yeguo",
-      "upstreamRef": "main",
-      "sourceImport": "imported",
-      "license": "not-declared",
-      "repo": "xycvip/RedGuoAPI",
-      "path": "modules-all/yeguo",
-      "adult": true,
-      "tag": "yeguo-v1.0.1",
-      "releaseTag": "yeguo-v1.0.1",
-      "sha256": {
-        "manifest.json": "fccfda9ddd69c70c3fd339e9f02be77a6b62737324b9f94460ff409c6d29755e",
-        "main.js": "d6d98cb28188ae73a04439746381a5057e920bd4682bfd730ffdd0b39402aba1"
-      },
-      "assetName": "yeguo-1.0.1.zip",
-      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/yeguo-v1.0.1/yeguo-1.0.1.zip"
     },
     {
       "id": "hanime1",
@@ -755,6 +595,185 @@
       "releaseTag": "duanju-one-v1.0.0",
       "assetName": "duanju-one-1.0.0.zip",
       "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/duanju-one-v1.0.0/duanju-one-1.0.0.zip"
+    },
+    {
+      "id": "dsd",
+      "name": "帝果",
+      "version": "1.0.1",
+      "runtime": "js",
+      "api": 1,
+      "hosts": [
+        "dsd.com.se",
+        "www.dsd.com.se"
+      ],
+      "capabilities": [
+        "search"
+      ],
+      "aliases": [
+        "dsd.com.se",
+        "www.dsd.com.se"
+      ],
+      "baseUrl": "https://www.dsd.com.se",
+      "allowEmptyCatalog": true,
+      "upstream": "https://github.com/guoapp-modules/dsd",
+      "upstreamRef": "main",
+      "sourceImport": "imported",
+      "license": "not-declared",
+      "repo": "xycvip/RedGuoAPI",
+      "path": "modules-all/dsd",
+      "sha256": {
+        "manifest.json": "07f65a73671a7bd1e846297628f12b87c7880030b1efea21fd6fc94ad2637a51",
+        "main.js": "265afa272ac65273ec5d01b815d7905de3566c4329b57e131f854ec8105dbbbc"
+      },
+      "adult": true,
+      "tag": "dsd-v1.0.1",
+      "releaseTag": "dsd-v1.0.1",
+      "assetName": "dsd-1.0.1.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/dsd-v1.0.1/dsd-1.0.1.zip"
+    },
+    {
+      "id": "huangguoai",
+      "name": "黄果 AI",
+      "version": "1.0.2",
+      "runtime": "js",
+      "api": 1,
+      "hosts": [
+        "huangguoai.com",
+        "*.lbvrhyir.cc",
+        "*.xxbgwypx.cc",
+        "*.ediayikma.cc",
+        "*.agdkczeyx.cc"
+      ],
+      "capabilities": [
+        "search",
+        "rankings"
+      ],
+      "aliases": [
+        "huangguo",
+        "huangguoai.com"
+      ],
+      "baseUrl": "https://huangguoai.com",
+      "allowEmptyCatalog": false,
+      "upstream": "https://github.com/guoapp-modules/huangguoai",
+      "upstreamRef": "main",
+      "sourceImport": "imported",
+      "license": "not-declared",
+      "repo": "xycvip/RedGuoAPI",
+      "path": "modules-all/huangguoai",
+      "sha256": {
+        "manifest.json": "a73abca26459c57fc6221b0285b6552240a7e6a24d409d07a0174ded325fb44f",
+        "main.js": "7ed6ee4cfe44126eb7fa7a4be7fcb50f0ed62f7e8033db8b239ddcc5674830ac"
+      },
+      "adult": true,
+      "tag": "huangguoai-v1.0.1",
+      "releaseTag": "huangguoai-v1.0.1",
+      "assetName": "huangguoai-1.0.1.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/huangguoai-v1.0.1/huangguoai-1.0.1.zip"
+    },
+    {
+      "id": "missav",
+      "name": "MissAV",
+      "version": "1.0.2",
+      "runtime": "js",
+      "api": 1,
+      "hosts": [
+        "missav.ai",
+        "www.missav.ai",
+        "missav.ws",
+        "www.missav.ws",
+        "missav.live",
+        "www.missav.live",
+        "missav.fans",
+        "www.missav.fans",
+        "missav.media",
+        "www.missav.media",
+        "surrit.com"
+      ],
+      "capabilities": [
+        "search"
+      ],
+      "aliases": [
+        "missav.ai",
+        "www.missav.ai",
+        "missav.ws",
+        "www.missav.ws",
+        "missav.live",
+        "www.missav.live",
+        "missav.fans",
+        "www.missav.fans",
+        "missav.media",
+        "www.missav.media"
+      ],
+      "baseUrl": "https://missav.ai",
+      "allowEmptyCatalog": true,
+      "upstream": "https://github.com/guoapp-modules/missav",
+      "upstreamRef": "main",
+      "sourceImport": "imported",
+      "license": "not-declared",
+      "repo": "xycvip/RedGuoAPI",
+      "path": "modules-all/missav",
+      "sha256": {
+        "manifest.json": "dfde85817039ea20d390a55ad4905234e4953c4effba6034b4ab7f6dbb582457",
+        "main.js": "ab1932a66b1c931f5847d37338e59b68352b458d6990aa22c30a3192780f6e0d"
+      },
+      "adult": true,
+      "tag": "missav-v1.0.1",
+      "releaseTag": "missav-v1.0.1",
+      "assetName": "missav-1.0.1.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/missav-v1.0.1/missav-1.0.1.zip"
+    },
+    {
+      "id": "yeguo",
+      "name": "野果",
+      "version": "1.0.2",
+      "runtime": "js",
+      "api": 1,
+      "hosts": [
+        "attract.wgssxzmb.cc",
+        "as.wgssxzmb.cc",
+        "anyway.wgssxzmb.cc",
+        "analyze.wgssxzmb.cc",
+        "*.wgssxzmb.cc",
+        "*.ukbitjmg.cc",
+        "yeguodj.com",
+        "www.yeguodj.com",
+        "ygdj32.com",
+        "*.vgbyziuz.cc",
+        "*.buxefaex.cc",
+        "*.fzchosdi.cc",
+        "*.lwblvxvy.cc"
+      ],
+      "capabilities": [
+        "search"
+      ],
+      "aliases": [
+        "ygdj7.com",
+        "www.ygdj7.com",
+        "ygdj15.com",
+        "www.ygdj15.com",
+        "analyze.buxefaex.cc",
+        "attract.wgssxzmb.cc",
+        "delta.ygrwdsgt.cc",
+        "yeguodj.com",
+        "www.yeguodj.com"
+      ],
+      "baseUrl": "https://attract.wgssxzmb.cc",
+      "allowEmptyCatalog": true,
+      "upstream": "https://github.com/guoapp-modules/yeguo",
+      "upstreamRef": "main",
+      "sourceImport": "imported",
+      "license": "not-declared",
+      "repo": "xycvip/RedGuoAPI",
+      "path": "modules-all/yeguo",
+      "sha256": {
+        "manifest.json": "8d7c1e5d2e92dcc70f37310416b1320ce595f3dba1830eef570bf665e2c934e6",
+        "main.js": "12f676e06f4ba4911a76e8780c62692d7259124bb6a03c6fa7ddfdcbae4c6a93"
+      },
+      "adult": true,
+      "tag": "yeguo-v1.0.1",
+      "releaseTag": "yeguo-v1.0.1",
+      "assetName": "yeguo-1.0.1.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/yeguo-v1.0.1/yeguo-1.0.1.zip"
     }
   ]
 }

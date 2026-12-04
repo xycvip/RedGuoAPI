@@ -1,10 +1,10 @@
 {
   "repository": "guoapp-modules/huangguoai",
   "ref": "main",
-  "sourceTreeSha": "b7f1e5accc08cd93a4846f0bb6f67064aec1da56",
+  "sourceTreeSha": "fb097abdc4de8138278efc666973fcf81e47ad53",
   "files": {
-    "manifest.json": "7439d054b4672d1dc268bacfc886650e5142531905ff0fadc363e07af67efb61",
-    "main.js": "5b9e86ac42295b94b2abe1c8ee6a09cb2d86e01e45e44809f34ecb8b1cb7c5d0"
+    "manifest.json": "a73abca26459c57fc6221b0285b6552240a7e6a24d409d07a0174ded325fb44f",
+    "main.js": "7ed6ee4cfe44126eb7fa7a4be7fcb50f0ed62f7e8033db8b239ddcc5674830ac"
   },
   "importMethod": "source-copy"
 }
