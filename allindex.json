@@ -665,10 +665,10 @@
         "main.js": "7ed6ee4cfe44126eb7fa7a4be7fcb50f0ed62f7e8033db8b239ddcc5674830ac"
       },
       "adult": true,
-      "tag": "huangguoai-v1.0.1",
-      "releaseTag": "huangguoai-v1.0.1",
-      "assetName": "huangguoai-1.0.1.zip",
-      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/huangguoai-v1.0.1/huangguoai-1.0.1.zip"
+      "tag": "huangguoai-v1.0.2",
+      "releaseTag": "huangguoai-v1.0.2",
+      "assetName": "huangguoai-1.0.2.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/huangguoai-v1.0.2/huangguoai-1.0.2.zip"
     },
     {
       "id": "missav",
@@ -717,10 +717,10 @@
         "main.js": "ab1932a66b1c931f5847d37338e59b68352b458d6990aa22c30a3192780f6e0d"
       },
       "adult": true,
-      "tag": "missav-v1.0.1",
-      "releaseTag": "missav-v1.0.1",
-      "assetName": "missav-1.0.1.zip",
-      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/missav-v1.0.1/missav-1.0.1.zip"
+      "tag": "missav-v1.0.2",
+      "releaseTag": "missav-v1.0.2",
+      "assetName": "missav-1.0.2.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/missav-v1.0.2/missav-1.0.2.zip"
     },
     {
       "id": "yeguo",
@@ -770,10 +770,10 @@
         "main.js": "12f676e06f4ba4911a76e8780c62692d7259124bb6a03c6fa7ddfdcbae4c6a93"
       },
       "adult": true,
-      "tag": "yeguo-v1.0.1",
-      "releaseTag": "yeguo-v1.0.1",
-      "assetName": "yeguo-1.0.1.zip",
-      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/yeguo-v1.0.1/yeguo-1.0.1.zip"
+      "tag": "yeguo-v1.0.2",
+      "releaseTag": "yeguo-v1.0.2",
+      "assetName": "yeguo-1.0.2.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/yeguo-v1.0.2/yeguo-1.0.2.zip"
     }
   ]
 }
