@@ -771,10 +771,10 @@
         "main.js": "367717bb85fdd712c3b50ac06b5c410c98e8d15d7a1489c2c2b176a6251b7b29"
       },
       "adult": true,
-      "tag": "huangdou-v1.0.0",
-      "releaseTag": "huangdou-v1.0.0",
-      "assetName": "huangdou-1.0.0.zip",
-      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/huangdou-v1.0.0/huangdou-1.0.0.zip"
+      "tag": "huangdou-v1.0.1",
+      "releaseTag": "huangdou-v1.0.1",
+      "assetName": "huangdou-1.0.1.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/huangdou-v1.0.1/huangdou-1.0.1.zip"
     }
   ]
 }
