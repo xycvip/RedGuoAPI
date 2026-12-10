@@ -440,53 +440,6 @@
       "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/chaoliu-v1.0.9/chaoliu-1.0.9.zip"
     },
     {
-      "id": "huangdou",
-      "name": "黄豆",
-      "version": "1.0.0",
-      "runtime": "js",
-      "api": 1,
-      "hosts": [
-        "ferncider.cc",
-        "onyxripple.cc",
-        "reeflumen.cc",
-        "niniharbor.top",
-        "halomeadow.top",
-        "larksummit.icu"
-      ],
-      "capabilities": [
-        "rankings",
-        "cover",
-        "metadata"
-      ],
-      "aliases": [
-        "tideember.cc",
-        "xqjurgek.top",
-        "ferncider.cc",
-        "onyxripple.cc",
-        "reeflumen.cc",
-        "niniharbor.top",
-        "halomeadow.top",
-        "larksummit.icu"
-      ],
-      "baseUrl": "https://ferncider.cc",
-      "allowEmptyCatalog": false,
-      "upstream": "https://github.com/guoapp-modules/huangdou",
-      "upstreamRef": "main",
-      "sourceImport": "imported",
-      "license": "not-declared",
-      "repo": "xycvip/RedGuoAPI",
-      "path": "modules-all/huangdou",
-      "sha256": {
-        "manifest.json": "d58c2a7f69b764ebfef265cdd3693a5fd96b261c3938ad6c040d233bd27605d1",
-        "main.js": "c1c0aa9d54e1825acfd4411b58e634d58e131a1f0a7266df6d52fce7324aac26"
-      },
-      "adult": true,
-      "tag": "huangdou-v1.0.0",
-      "releaseTag": "huangdou-v1.0.0",
-      "assetName": "huangdou-1.0.0.zip",
-      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/huangdou-v1.0.0/huangdou-1.0.0.zip"
-    },
-    {
       "id": "huangguo-old",
       "name": "黄果旧版",
       "version": "1.0.0",
@@ -774,6 +727,54 @@
       "releaseTag": "yeguo-v1.0.2",
       "assetName": "yeguo-1.0.2.zip",
       "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/yeguo-v1.0.2/yeguo-1.0.2.zip"
+    },
+    {
+      "id": "huangdou",
+      "name": "黄豆",
+      "version": "1.0.1",
+      "runtime": "js",
+      "api": 1,
+      "hosts": [
+        "ferncider.cc",
+        "onyxripple.cc",
+        "reeflumen.cc",
+        "niniharbor.top",
+        "halomeadow.top",
+        "larksummit.icu"
+      ],
+      "capabilities": [
+        "rankings",
+        "cover",
+        "metadata",
+        "account"
+      ],
+      "aliases": [
+        "tideember.cc",
+        "xqjurgek.top",
+        "ferncider.cc",
+        "onyxripple.cc",
+        "reeflumen.cc",
+        "niniharbor.top",
+        "halomeadow.top",
+        "larksummit.icu"
+      ],
+      "baseUrl": "https://ferncider.cc",
+      "allowEmptyCatalog": false,
+      "upstream": "https://github.com/guoapp-modules/huangdou",
+      "upstreamRef": "main",
+      "sourceImport": "imported",
+      "license": "not-declared",
+      "repo": "xycvip/RedGuoAPI",
+      "path": "modules-all/huangdou",
+      "sha256": {
+        "manifest.json": "65611990a31c75d67daf664d8b48f2150a7b610bab2db094ff84cf1e26f3778a",
+        "main.js": "367717bb85fdd712c3b50ac06b5c410c98e8d15d7a1489c2c2b176a6251b7b29"
+      },
+      "adult": true,
+      "tag": "huangdou-v1.0.0",
+      "releaseTag": "huangdou-v1.0.0",
+      "assetName": "huangdou-1.0.0.zip",
+      "assetUrl": "https://github.com/xycvip/RedGuoAPI/releases/download/huangdou-v1.0.0/huangdou-1.0.0.zip"
     }
   ]
 }
