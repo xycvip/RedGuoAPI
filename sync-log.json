@@ -2410,6 +2410,57 @@
       ],
       "failed": [],
       "fatalErrors": []
+    },
+    {
+      "runAt": "2026-12-10T05:47:44Z",
+      "status": "completed",
+      "scannedRepositories": 22,
+      "moduleRepositories": 17,
+      "added": [],
+      "updated": [],
+      "unchanged": [
+        "beabox",
+        "dsd",
+        "guipian",
+        "hanxiaoquan",
+        "heitao",
+        "huangguo-video",
+        "huangguoai",
+        "huangju",
+        "jinguoduanju",
+        "missav",
+        "sorani",
+        "hanime1",
+        "ikanbot",
+        "chaoliu",
+        "huangdou",
+        "huangguo-old",
+        "duanju-one"
+      ],
+      "skipped": [
+        {
+          "id": ".github",
+          "reason": "非模块候选仓库"
+        },
+        {
+          "id": "template",
+          "reason": "非模块候选仓库"
+        },
+        {
+          "id": "yeguo",
+          "reason": "manifest 不符合模块规范"
+        },
+        {
+          "id": "index",
+          "reason": "非模块候选仓库"
+        },
+        {
+          "id": "taiquan",
+          "reason": "manifest 不符合模块规范"
+        }
+      ],
+      "failed": [],
+      "fatalErrors": []
     }
   ]
 }
