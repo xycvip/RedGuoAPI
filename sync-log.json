@@ -2,47 +2,6 @@
   "schemaVersion": 1,
   "runs": [
     {
-      "runAt": "2026-11-19T04:37:17Z",
-      "status": "completed",
-      "scannedRepositories": 18,
-      "moduleRepositories": 15,
-      "added": [
-        "beabox",
-        "dsd",
-        "guipian",
-        "hanxiaoquan",
-        "heitao",
-        "hongguo",
-        "huangguo-video",
-        "huangguoai",
-        "huangju",
-        "jinguoduanju",
-        "missav",
-        "sorani",
-        "yeguo",
-        "hanime1",
-        "ikanbot"
-      ],
-      "updated": [],
-      "unchanged": [],
-      "skipped": [
-        {
-          "id": ".github",
-          "reason": "非模块候选仓库"
-        },
-        {
-          "id": "template",
-          "reason": "非模块候选仓库"
-        },
-        {
-          "id": "index",
-          "reason": "非模块候选仓库"
-        }
-      ],
-      "failed": [],
-      "fatalErrors": []
-    },
-    {
       "runAt": "2026-11-19T17:28:02Z",
       "status": "completed",
       "scannedRepositories": 18,
@@ -5221,6 +5180,94 @@
         }
       ],
       "failed": [],
+      "fatalErrors": []
+    },
+    {
+      "runAt": "2026-12-25T06:23:37Z",
+      "status": "completed_with_errors",
+      "scannedRepositories": 22,
+      "moduleRepositories": 5,
+      "added": [],
+      "updated": [],
+      "unchanged": [
+        "guipian",
+        "huangguo-video",
+        "sorani",
+        "hanime1",
+        "chaoliu"
+      ],
+      "skipped": [
+        {
+          "id": ".github",
+          "reason": "非模块候选仓库"
+        },
+        {
+          "id": "template",
+          "reason": "非模块候选仓库"
+        },
+        {
+          "id": "beabox",
+          "reason": "manifest 不符合模块规范"
+        },
+        {
+          "id": "huangguoai",
+          "reason": "manifest 不符合模块规范"
+        },
+        {
+          "id": "yeguo",
+          "reason": "manifest 不符合模块规范"
+        },
+        {
+          "id": "index",
+          "reason": "非模块候选仓库"
+        },
+        {
+          "id": "huangdou",
+          "reason": "manifest 不符合模块规范"
+        },
+        {
+          "id": "taiquan",
+          "reason": "manifest 不符合模块规范"
+        }
+      ],
+      "failed": [
+        {
+          "id": "dsd",
+          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "id": "hanxiaoquan",
+          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "id": "heitao",
+          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "id": "huangju",
+          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "id": "jinguoduanju",
+          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "id": "missav",
+          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "id": "ikanbot",
+          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "id": "huangguo-old",
+          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "id": "duanju-one",
+          "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+        }
+      ],
       "fatalErrors": []
     }
   ]
