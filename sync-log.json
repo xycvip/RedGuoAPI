@@ -2,48 +2,6 @@
   "schemaVersion": 1,
   "runs": [
     {
-      "runAt": "2026-11-21T00:01:53Z",
-      "status": "completed",
-      "scannedRepositories": 19,
-      "moduleRepositories": 16,
-      "added": [],
-      "updated": [],
-      "unchanged": [
-        "beabox",
-        "dsd",
-        "guipian",
-        "hanxiaoquan",
-        "heitao",
-        "hongguo",
-        "huangguo-video",
-        "huangguoai",
-        "huangju",
-        "jinguoduanju",
-        "missav",
-        "sorani",
-        "yeguo",
-        "hanime1",
-        "ikanbot",
-        "chaoliu"
-      ],
-      "skipped": [
-        {
-          "id": ".github",
-          "reason": "非模块候选仓库"
-        },
-        {
-          "id": "template",
-          "reason": "非模块候选仓库"
-        },
-        {
-          "id": "index",
-          "reason": "非模块候选仓库"
-        }
-      ],
-      "failed": [],
-      "fatalErrors": []
-    },
-    {
       "runAt": "2026-11-21T07:23:10Z",
       "status": "completed",
       "scannedRepositories": 19,
@@ -5293,6 +5251,69 @@
     },
     {
       "runAt": "2026-12-26T07:23:02Z",
+      "status": "completed",
+      "scannedRepositories": 22,
+      "moduleRepositories": 13,
+      "added": [],
+      "updated": [],
+      "unchanged": [
+        "dsd",
+        "guipian",
+        "hanxiaoquan",
+        "heitao",
+        "huangguo-video",
+        "huangju",
+        "jinguoduanju",
+        "missav",
+        "sorani",
+        "hanime1",
+        "ikanbot",
+        "chaoliu",
+        "duanju-one"
+      ],
+      "skipped": [
+        {
+          "id": ".github",
+          "reason": "非模块候选仓库"
+        },
+        {
+          "id": "template",
+          "reason": "非模块候选仓库"
+        },
+        {
+          "id": "beabox",
+          "reason": "manifest 不符合模块规范"
+        },
+        {
+          "id": "huangguoai",
+          "reason": "manifest 不符合模块规范"
+        },
+        {
+          "id": "yeguo",
+          "reason": "manifest 不符合模块规范"
+        },
+        {
+          "id": "index",
+          "reason": "非模块候选仓库"
+        },
+        {
+          "id": "huangdou",
+          "reason": "manifest 不符合模块规范"
+        },
+        {
+          "id": "huangguo-old",
+          "reason": "manifest 不符合模块规范"
+        },
+        {
+          "id": "taiquan",
+          "reason": "manifest 不符合模块规范"
+        }
+      ],
+      "failed": [],
+      "fatalErrors": []
+    },
+    {
+      "runAt": "2026-12-26T14:57:41Z",
       "status": "completed",
       "scannedRepositories": 22,
       "moduleRepositories": 13,
