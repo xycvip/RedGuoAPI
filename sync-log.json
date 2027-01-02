@@ -2,49 +2,6 @@
   "schemaVersion": 1,
   "runs": [
     {
-      "runAt": "2026-11-28T16:57:28Z",
-      "status": "completed",
-      "scannedRepositories": 20,
-      "moduleRepositories": 17,
-      "added": [],
-      "updated": [],
-      "unchanged": [
-        "beabox",
-        "dsd",
-        "guipian",
-        "hanxiaoquan",
-        "heitao",
-        "huangguo-video",
-        "huangguoai",
-        "huangju",
-        "jinguoduanju",
-        "missav",
-        "sorani",
-        "yeguo",
-        "hanime1",
-        "ikanbot",
-        "chaoliu",
-        "huangdou",
-        "huangguo-old"
-      ],
-      "skipped": [
-        {
-          "id": ".github",
-          "reason": "非模块候选仓库"
-        },
-        {
-          "id": "template",
-          "reason": "非模块候选仓库"
-        },
-        {
-          "id": "index",
-          "reason": "非模块候选仓库"
-        }
-      ],
-      "failed": [],
-      "fatalErrors": []
-    },
-    {
       "runAt": "2026-11-28T22:50:29Z",
       "status": "completed",
       "scannedRepositories": 20,
@@ -5788,6 +5745,20 @@
     },
     {
       "runAt": "2027-01-02T07:49:45Z",
+      "status": "completed_with_errors",
+      "scannedRepositories": 0,
+      "moduleRepositories": 0,
+      "added": [],
+      "updated": [],
+      "unchanged": [],
+      "skipped": [],
+      "failed": [],
+      "fatalErrors": [
+        "HTTPError: HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "runAt": "2027-01-02T15:28:23Z",
       "status": "completed_with_errors",
       "scannedRepositories": 0,
       "moduleRepositories": 0,
